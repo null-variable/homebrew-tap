@@ -1,9 +1,9 @@
 cask "null-term" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.1.0"
-  sha256 arm:   "04f078c69391b2ad7e99b9a53bf9ca83afe4392f163ee154134395911ab19569",
-         intel: "fcbf7dcf17e3269ee2512bcb6b23af3fa3cbe4556c92a4ae8765fac2e6b6f84a"
+  version "0.1.1"
+  sha256 arm:   "ff28362470fe6b4dc7b287badf7a1e3c57221a82c22fbab6d1ce6b49479b52d6",
+         intel: "4dbae3aac5408e4255033d7194d029a0bacc84803a1a342d6bfbc178dd1a2a30"
 
   url "https://github.com/null-variable/null-term/releases/download/v#{version}/null-term-#{version}-#{arch}.dmg"
   name "null-term"
