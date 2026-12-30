@@ -6,7 +6,9 @@ Homebrew casks and formulae for null-variable products.
 brew tap null-variable/tap
 ```
 
-No casks are published yet.
+| Cask | Install |
+| --- | --- |
+| [null-term](https://github.com/null-variable/null-term) | `brew install --cask null-variable/tap/null-term` |
 
 ## License
 
